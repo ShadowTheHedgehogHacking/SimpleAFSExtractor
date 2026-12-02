@@ -1,8 +1,12 @@
 # SimpleAFSExtractor
 
-Extract audio from AFS archive. Frontend for Sewer56's AFSLib
+Extract audio from AFS archive.
 
-## Dev / How to build
-Release build with Powershell:
+Drag and drop an AFS onto the exe, or use the command line:
 
-`dotnet publish -c Release`
+`SimpleAFSExtractor [--wav] [--no-index] <filenames of AFS>`
+
+Files are extracted to a folder next to the AFS, e.g. `PJS.afs` -> `PJS_extracted`
+
+* `--wav` converts .adx to .wav
+* `--no-index` leaves the index out of filenames (raw filenames in the AFS)
